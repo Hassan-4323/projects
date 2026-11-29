@@ -53,7 +53,7 @@ async function authSystemUserMiddleware(req,res, next){
     }
     catch(err){
         return res.status(401).json({
-            message : "Unauthorized access, token is invalid"
+            message : "Unauthorized access, token is invalid",
         })
     }
 
