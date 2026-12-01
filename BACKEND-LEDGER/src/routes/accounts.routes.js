@@ -12,4 +12,12 @@ const router = express.Router();
 
 router.post('/',authMiddleware.authMiddleware, accountController.createAccountController);
 
+/**
+ * GET /api/accounts/balance/:accountId
+ */
+
+
+
+
+
 module.exports = router
