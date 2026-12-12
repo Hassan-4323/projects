@@ -13,10 +13,18 @@ const router = express.Router();
 router.post('/',authMiddleware.authMiddleware, accountController.createAccountController);
 
 /**
+ * GET /api/accounts/
+ * GET all accounts of the logged In User
+ * Protected Route
+ */
+
+router.get("/", authMiddleware.authMiddleware, accountController.getUserAccountsController)
+
+/**
  * GET /api/accounts/balance/:accountId
  */
 
-
+router.get('/balance/accountId', authMiddleware.authMiddleware, accountController.getAccountBalanceController);
 
 
 
